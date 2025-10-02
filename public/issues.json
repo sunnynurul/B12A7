@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Login page crash on submit",
+    "status": "Open",
+    "description": "Clicking the submit button crashes the app with a 500 error.",
+    "id": 101,
+    "priority": "High",
+    "customer": "Alice Johnson",
+    "createdAt": "2025-09-20"
+  },
+  {
+    "title": "Misaligned navbar on mobile",
+    "status": "In Progress",
+    "description": "The navbar items stack incorrectly on the app with a small screens.",
+    "id": 102,
+    "priority": "Medium",
+    "customer": "Bob Smith",
+    "createdAt": "2025-09-21"
+  },
+  {
+    "title": "Spelling error on homepage",
+    "status": "Resolved",
+    "description": "The word 'successful' should be 'successful' in the hero text.",
+    "id": 103,
+    "priority": "Low",
+    "customer": "Clara Lee",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "title": "Search bar not responsive",
+    "status": "Open",
+    "description": "Search bar doesn't resize properly on tablet view with some error.",
+    "id": 104,
+    "priority": "Medium",
+    "customer": "David Miller",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "title": "404 error on help page",
+    "status": "Closed",
+    "description": "Help page link leads to a 404 error.",
+    "id": 105,
+    "priority": "High",
+    "customer": "Ella Davis",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "title": "Button click not triggering event",
+    "status": "In Progress",
+    "description": "Submit button does not trigger form submission.",
+    "id": 106,
+    "priority": "High",
+    "customer": "Frank Moore",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "title": "Image carousel overlaps text",
+    "status": "Open",
+    "description": "Carousel on the homepage overlaps header text on desktop.",
+    "id": 107,
+    "priority": "Low",
+    "customer": "Grace Kim",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "title": "Incorrect pricing displayed",
+    "status": "Resolved",
+    "description": "Product page shows  on the homepage outdated prices form submission.",
+    "id": 108,
+    "priority": "High",
+    "customer": "Henry Clark",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "title": "Notification dropdown closing",
+    "status": "In Progress",
+    "description": "Dropdown remains open after clicking outside.",
+    "id": 109,
+    "priority": "Medium",
+    "customer": "Isabella Martin",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "title": "Footer links redirect to wrong",
+    "status": "Open",
+    "description": "Several footer links redirect to unrelated pages.",
+    "id": 110,
+    "priority": "Medium",
+    "customer": "Jack Wilson",
+    "createdAt": "2025-09-24"
+  }
+]
